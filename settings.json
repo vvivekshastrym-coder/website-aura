@@ -1,0 +1,19 @@
+﻿{
+    "python.testing.pytestArgs": [
+        "ecommerce-platform"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "files.exclude": {
+        "**/.next": true,
+        "**/node_modules": true,
+        "**/*.tsbuildinfo": true,
+        "**/dev.db": true
+    },
+    "search.exclude": {
+        "**/.next": true,
+        "**/node_modules": true,
+        "**/*.tsbuildinfo": true,
+        "**/dev.db": true
+    }
+}
